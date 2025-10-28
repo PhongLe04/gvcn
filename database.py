@@ -618,7 +618,7 @@ def seed_students(cur: sqlite3.Cursor) -> None:
     rows = cur.fetchall()
     for row in rows:
         username = row[1]
-    student_users.append((row[0], username, hash_password("student123")))
+        student_users.append((row[0], username, hash_password("student123")))
     cur.executemany(
         "INSERT INTO student_users(student_id, username, password_hash) VALUES (?,?,?);",
         student_users,
