@@ -1,0 +1,241 @@
+Câu hỏi,Đáp án A,Đáp án B,Đáp án C,Đáp án D,Đáp án đúng(A/B/C/D),Chương(1/2/3/4/5/6), Loại(Bắt buộc / ôn tập)
+"Quá trình xử lí thông tin bằng máy tính gồm mấy bước chính?",1,2,3,4,C,1,Bắt buộc
+"Đâu là định nghĩa đúng nhất về thông tin?","Là dữ liệu đã được xử lý, có ý nghĩa và hữu ích cho người dùng.","Là các số, văn bản, hình ảnh.","Là các tín hiệu vật lý.","Là các bit trong máy tính.",A,1,Bắt buộc
+"Đơn vị lưu trữ dữ liệu nhỏ nhất trong máy tính là gì?",Byte,Bit,Kilobyte,Megabyte,B,1,Bắt buộc
+"1 Kilobyte (KB) tương đương với bao nhiêu byte?",1000 byte,1024 byte,8 byte,100 byte,B,1,Bắt buộc
+"Thiết bị nào sau đây là thiết bị số?",Đồng hồ cơ,Đĩa than,Máy tính xách tay,Sách giấy,C,1,Bắt buộc
+"Hệ đếm nào được sử dụng trong máy tính để biểu diễn thông tin?",Hệ thập phân,Hệ nhị phân,Hệ thập lục phân,Hệ bát phân,B,1,Bắt buộc
+"Số 19 trong hệ thập phân được biểu diễn như thế nào trong hệ nhị phân?",10011,11001,10101,10010,A,1,Bắt buộc
+"Phép toán lôgic AND chỉ đúng khi nào?","Khi cả hai mệnh đề đầu vào đều đúng.","Khi có ít nhất một mệnh đề đầu vào đúng.","Khi cả hai mệnh đề đầu vào đều sai.","Khi hai mệnh đề đầu vào khác nhau.",A,1,Bắt buộc
+"Phép toán lôgic OR sai khi nào?","Khi cả hai mệnh đề đầu vào đều đúng.","Khi có ít nhất một mệnh đề đầu vào đúng.","Khi cả hai mệnh đề đầu vào đều sai.","Khi hai mệnh đề đầu vào khác nhau.",C,1,Bắt buộc
+"Quá trình chuyển đổi âm thanh tương tự sang dạng số được gọi là gì?",Số hoá âm thanh,Giải mã âm thanh,Nén âm thanh,Mã hoá âm thanh,A,1,Bắt buộc
+"Hệ màu nào thường được sử dụng để hiển thị màu trên màn hình máy tính?",CMYK,RGB,Grayscale,HSB,B,1,Bắt buộc
+"Định dạng ảnh nào có đặc điểm là nén không mất dữ liệu và hỗ trợ nền trong suốt?",JPEG,GIF,PNG,BMP,C,1,Bắt buộc
+"Thiết bị nào được coi là một ""hệ thống xử lí thông tin""?",Đồng hồ đeo tay thông minh (smartwatch),Đồng hồ quả lắc,Máy ảnh cơ,Nhiệt kế thủy ngân,A,1,Bắt buộc
+"Cuộc cách mạng công nghiệp lần thứ tư (Công nghiệp 4.0) gắn liền với sự phát triển của công nghệ nào?",Động cơ hơi nước,Điện và sản xuất hàng loạt,Máy tính và tự động hóa,Trí tuệ nhân tạo (AI), Internet vạn vật (IoT), dữ liệu lớn (Big Data),D,1,Bắt buộc
+"Hệ điều hành nào là hệ điều hành đầu tiên ra đời, hầu hết các hệ điều hành hiện đại đều dựa trên nguyên lí của nó?",Windows,macOS,Android,"OS/360 (1964) của IBM",D,1,Bắt buộc
+"World Wide Web (WWW) được phát minh vào năm nào?",1983,1990,1992,2000,C,1,Bắt buộc
+"Ngôn ngữ lập trình bậc cao nào được cho là phổ biến nhất để dạy và học lập trình hiện nay?",Pascal,Fortran,C++,Python,D,1,Bắt buộc
+"Bảng mã nào sử dụng 8 bit để biểu diễn 256 kí tự khác nhau?",ASCII,ASCII mở rộng,Unicode,UTF-8,B,1,Bắt buộc
+"Phép toán 1101 + 1011 trong hệ nhị phân cho kết quả là bao nhiêu?",11000,10110,11100,10000,A,1,Bắt buộc
+"Giá trị lôgic ""Đúng"" và ""Sai"" thường được biểu diễn bởi cặp số nào trong máy tính?",1 và -1,2 và 0,1 và 0,1 và 2,C,1,Bắt buộc
+"Trong quá trình xử lí thông tin, bước nào diễn ra đầu tiên?","Đưa ra kết quả","Xử lí dữ liệu","Tiếp nhận dữ liệu","Lưu trữ dữ liệu",C,1,ôn tập
+"Dữ liệu (Data) khác Thông tin (Information) ở điểm nào?","Dữ liệu không có ý nghĩa khi đứng một mình, thông tin thì có.","Thông tin không có ý nghĩa khi đứng một mình, dữ liệu thì có.","Chúng hoàn toàn giống nhau.","Dữ liệu là tập hợp con của thông tin.",A,1,ôn tập
+"1 Megabyte (MB) bằng bao nhiêu Kilobyte (KB)?",1000 KB,1024 KB,8 KB,100 KB,B,1,ôn tập
+"1 Gigabyte (GB) bằng bao nhiêu Megabyte (MB)?",1000 MB,1024 MB,8 MB,100 MB,B,1,ôn tập
+"1 Terabyte (TB) bằng bao nhiêu Gigabyte (GB)?",1000 GB,1024 GB,8 GB,100 GB,B,1,ôn tập
+"Tại sao nói máy tính ""xử lí thông tin"" thực chất là ""xử lí dữ liệu""?","Vì máy tính chỉ có thể hiểu và xử lí dữ liệu dưới dạng các bit.","Vì thông tin và dữ liệu là một.","Vì máy tính không thể lưu trữ thông tin.","Vì con người không thể hiểu được thông tin.",A,1,ôn tập
+"Thiết bị nào sau đây KHÔNG phải là thiết bị số?","Máy tính bảng","Điện thoại thông minh","Thẻ nhớ","Đĩa hát (đĩa vinyl)",D,1,ôn tập
+"Ưu điểm của việc lưu trữ thông tin trên thiết bị số là gì?","Gọn nhẹ, dễ dàng tìm kiếm, sao chép và chia sẻ.","Bền vững với thời gian, không bị hỏng hóc.","Chi phí rất thấp, gần như miễn phí.","Hoàn toàn bảo mật, không thể bị đánh cắp.",A,1,ôn tập
+"Số 25 trong hệ thập phân được biểu diễn như thế nào trong hệ nhị phân?",11001,10011,11010,10110,A,1,ôn tập
+"Số nhị phân 10101 tương ứng với số thập phân nào?",19,20,21,22,C,1,ôn tập
+"Phép toán 101 x 11 trong hệ nhị phân cho kết quả là bao nhiêu?",1111,1011,1101,1001,A,1,ôn tập
+"Trong logic mệnh đề, ""Hà Nội là thủ đô của Việt Nam"" là một mệnh đề có giá trị chân lí là gì?",Đúng (True),Sai (False),Không xác định,Vừa đúng vừa sai,A,1,ôn tập
+"Phép toán lôgic NOT có chức năng gì?","Kết hợp hai mệnh đề.","Chọn một trong hai mệnh đề.","Phủ định một mệnh đề.","So sánh hai mệnh đề.",C,1,ôn tập
+"Biểu thức logic p AND NOT q đúng khi nào?","p đúng và q đúng","p đúng và q sai","p sai và q đúng","p sai và q sai",B,1,ôn tập
+"Quá trình số hóa âm thanh bao gồm những bước nào?","Lấy mẫu và biểu diễn giá trị mẫu.","Nén và giải nén.","Mã hóa và giải mã.","Tăng và giảm âm lượng.",A,1,ôn tập
+"Độ sâu màu (bit depth) trong biểu diễn hình ảnh là gì?","Số lượng màu sắc có thể biểu diễn.","Số bit cần thiết để mã hoá thông tin màu của một điểm ảnh.","Kích thước của một điểm ảnh.","Độ phân giải của hình ảnh.",B,1,ôn tập
+"Ảnh bitmap là gì?","Là ảnh được tạo từ các đối tượng hình học như đường thẳng, đường cong.","Là ảnh được tạo từ tập hợp các điểm ảnh (pixel).","Là ảnh 3D.","Là ảnh động.",B,1,ôn tập
+"Ảnh vector có ưu điểm gì so với ảnh bitmap?","Chất lượng không giảm khi phóng to, thu nhỏ.","Dung lượng file nhỏ hơn.","Dễ dàng chỉnh sửa chi tiết.","Tất cả các đáp án trên đều đúng.",A,1,ôn tập
+"Thiết bị thông minh (smart device) là gì?","Là thiết bị điện tử có khả năng hoạt động tự chủ một phần.","Là thiết bị có thể kết nối Internet.","Là thiết bị có màn hình cảm ứng.","Tất cả các đáp án trên.",A,1,ôn tập
+"Đâu là thành tựu của tin học trong lĩnh vực giao tiếp cộng đồng?","Thư điện tử (email).","Mạng xã hội.","Các ứng dụng nhắn tin.","Tất cả các đáp án trên.",D,1,ôn tập
+"Hệ quản trị cơ sở dữ liệu (Database Management System) là gì?","Là một phần mềm ứng dụng.","Là một hệ điều hành.","Là một công cụ để tạo, cập nhật và truy xuất dữ liệu có cấu trúc.","Là một ngôn ngữ lập trình.",C,1,ôn tập
+"Bảng mã Unicode ra đời để giải quyết vấn đề gì của bảng mã ASCII?","ASCII quá phức tạp.","ASCII không đủ để biểu diễn ký tự của tất cả các ngôn ngữ trên thế giới.","ASCII chiếm quá nhiều dung lượng.","ASCII không hỗ trợ tiếng Anh.",B,1,ôn tập
+"UTF-8 là gì?","Là một bảng mã ký tự.","Là một chuẩn mã hóa ký tự cho Unicode, có thể dùng 1 đến 4 byte.","Là một ngôn ngữ lập trình.","Là một hệ điều hành.",B,1,ôn tập
+"Việc số hoá văn bản là gì?","Là quá trình gõ văn bản bằng bàn phím.","Là quá trình chuyển văn bản từ dạng giấy sang dạng file máy tính.","Là quá trình dịch văn bản.","Là quá trình in văn bản.",B,1,ôntear
+"Kết quả của phép cộng 111 + 1 trong hệ nhị phân là bao nhiêu?",112,1000,120,200,B,1,ôn tập
+"Phép toán logic XOR đúng khi nào?","Khi cả hai đầu vào đều đúng.","Khi cả hai đầu vào đều sai.","Khi hai đầu vào giống nhau.","Khi hai đầu vào khác nhau.",D,1,ôn tập
+"PCM là viết tắt của cụm từ gì trong số hóa âm thanh?","Pulse Code Modulation","Private Computer Mode","Personal Communication Manager","Program Control Module",A,1,ôn tập
+"Tốc độ bit (Bit rate) trong âm thanh số có ý nghĩa gì?","Số lượng bit dữ liệu được xử lí trong một giây.","Chất lượng của âm thanh.","Độ lớn của file âm thanh.","Tất cả các đáp án trên.",A,1,ôn tập
+"Định dạng âm thanh nén không mất dữ liệu (lossless) là gì?",MP3,AAC,FLAC,WMA,C,1,ôn tập
+"Mỗi điểm ảnh (pixel) trên màn hình màu được tạo thành từ sự kết hợp của 3 màu cơ bản nào trong hệ RGB?",Đỏ, Lục, Lam,"Đỏ, Vàng, Lam","Lục, Vàng, Tím","Xanh, Đỏ, Tím",A,1,ôn tập
+"Với độ sâu màu 24 bit, có thể biểu diễn được bao nhiêu màu?",256,1024,"Khoảng 16,7 triệu","Hàng tỷ màu",C,1,ôn tập
+"Vai trò của Tin học trong nghiên cứu khoa học là gì?","Mô phỏng, tính toán nhanh.","Xử lí số liệu lớn.","Trao đổi thông tin.","Tất cả các đáp án trên.",D,1,ôn tập
+"Trợ thủ số cá nhân (PDA) là gì?","Là các thiết bị số hỗ trợ công việc và đời sống hằng ngày.","Là một phần mềm trên máy tính.","Là một người máy.","Là một dịch vụ trực tuyến.",A,1,ôn tập
+"Các hệ điều hành phổ biến trên điện thoại di động hiện nay là gì?","Windows và Linux","iOS và Android","macOS và Windows","Symbian và Blackberry OS",B,1,ôn tập
+"Số 15 trong hệ thập phân là số nào trong hệ nhị phân?",1111,1110,1011,1101,A,1,ôn tập
+"Số nhị phân 110010 đổi sang hệ thập phân là số nào?",48,49,50,51,C,1,ôn tập
+"Trong các thiết bị sau, thiết bị nào vừa là thiết bị vào vừa là thiết bị ra?","Bàn phím","Màn hình cảm ứng","Chuột","Máy in",B,1,ôn tập
+"Phát biểu nào sau đây là SAI về dữ liệu và thông tin?","Dữ liệu là đầu vào của quá trình xử lí thông tin.","Thông tin luôn chính xác và đáng tin cậy.","Thông tin là kết quả của việc xử lí dữ liệu.","Từ cùng một dữ liệu có thể rút ra nhiều thông tin khác nhau.",B,1,ôn tập
+"Một bài hát được lưu dưới dạng file MP3 là ví dụ về loại dữ liệu gì?","Dữ liệu số","Dữ liệu văn bản","Dữ liệu hình ảnh","Dữ liệu logic",A,1,ôn tập
+"Khi bạn xem dự báo thời tiết, thông tin bạn nhận được là gì?","Nhiệt độ, độ ẩm, khả năng mưa... đã được xử lí và trình bày.","Các con số đo được từ trạm khí tượng.","Các biểu đồ chưa được phân tích.","Các hình ảnh từ vệ tinh.",A,1,ôn tập
+"Đâu là ví dụ về thiết bị thông minh trong hệ thống IoT?","Công tơ điện tử có khả năng gửi dữ liệu về trung tâm.","Bóng đèn sợi đốt.","Cái quạt cơ.","Ấm đun nước siêu tốc.",A,1,ôn tập
+"Mạng máy tính là gì?","Là một tập hợp các máy tính được kết nối với nhau để chia sẻ tài nguyên.","Là một máy tính duy nhất.","Là một phần mềm.","Là mạng Internet.",A,2,Bắt buộc
+"Mạng LAN là viết tắt của cụm từ nào?","Local Area Network","Large Area Network","Long Area Network","Local Arena Network",A,2,Bắt buộc
+"Phạm vi hoạt động của mạng LAN thường ở đâu?","Toàn cầu","Trong một quốc gia","Trong một tòa nhà, một khu vực nhỏ","Trong một thành phố",C,2,Bắt buộc
+"Internet là gì?","Là một mạng LAN.","Là mạng máy tính toàn cầu.","Là một trang web.","Là một công ty.",B,2,Bắt buộc
+"Để kết nối Internet, máy tính cần có gì?","Một nhà cung cấp dịch vụ Internet (ISP).","Một modem.","Một trình duyệt web.","Tất cả các đáp án trên.",D,2,Bắt buộc
+"Điện toán đám mây (Cloud Computing) là gì?","Lưu trữ dữ liệu trên máy tính cá nhân.","Cung cấp các tài nguyên máy tính (lưu trữ, phần mềm,...) qua Internet.","Sử dụng nhiều máy tính cùng lúc.","Một loại mạng máy tính mới.",B,2,Bắt buộc
+"Dịch vụ ""Phần mềm như một dịch vụ"" (SaaS) là gì?","Cung cấp hạ tầng máy tính.","Cung cấp nền tảng để phát triển phần mềm.","Cung cấp các ứng dụng phần mềm hoàn chỉnh qua Internet.","Cung cấp dịch vụ lưu trữ.",C,2,Bắt buộc
+"Google Docs là một ví dụ về loại dịch vụ đám mây nào?",SaaS,PaaS,IaaS,Tất cả đều sai,A,2,Bắt buộc
+"Kết nối vạn vật (IoT) là gì?","Là mạng lưới kết nối các thiết bị vật lý với nhau và với Internet.","Là mạng xã hội cho các đồ vật.","Là một loại Internet mới.","Là một công nghệ thực tế ảo.",A,2,Bắt buộc
+"Đâu là một nguy cơ khi tham gia Internet?","Bị lừa đảo, đánh cắp thông tin cá nhân.","Bị bắt nạt trên mạng.","Nghiện game, mạng xã hội.","Tất cả các đáp án trên.",D,2,Bắt buộc
+"Phần mềm độc hại (malware) là gì?","Là phần mềm được viết ra với mục đích gây hại cho người dùng.","Là một loại virus.","Là một phần mềm miễn phí.","Là một lỗi trong chương trình.",A,2,Bắt buộc
+"Virus máy tính lây lan bằng cách nào?","Tự sao chép và lây nhiễm vào các file, chương trình khác.","Qua mạng không dây.","Qua màn hình máy tính.","Tự sinh ra trong máy tính.",A,2,Bắt buộc
+"Worm (sâu máy tính) khác virus ở điểm nào?","Worm có thể tự nhân bản và lây lan qua mạng mà không cần vật chủ.","Virus nguy hiểm hơn worm.","Worm không gây hại.","Virus không thể lây qua mạng.",A,2,Bắt buộc
+"Trojan Horse (ngựa thành Troa) hoạt động như thế nào?","Giả dạng một phần mềm hợp pháp để lừa người dùng cài đặt.","Tấn công trực tiếp vào hệ điều hành.","Mã hóa dữ liệu của người dùng.","Ăn cắp mật khẩu wifi.",A,2,Bắt buộc
+"Biện pháp nào giúp phòng chống phần mềm độc hại?","Cài đặt và cập nhật phần mềm diệt virus.","Không mở các tệp đính kèm, liên kết đáng ngờ.","Thận trọng khi tải xuống phần mềm từ Internet.","Tất cả các đáp án trên.",D,2,Bắt buộc
+"Tường lửa (Firewall) có chức năng gì?","Diệt virus.","Ngăn chặn truy cập trái phép vào mạng máy tính.","Tăng tốc độ Internet.","Lưu trữ dữ liệu.",B,2,Bắt buộc
+"Google Translate là công cụ dùng để làm gì?","Soạn thảo văn bản","Dịch ngôn ngữ","Tìm kiếm thông tin","Gửi email",B,2,Bắt buộc
+"Kho học liệu số là gì?","Là một thư viện sách giấy.","Là nơi lưu trữ các tài nguyên học tập dưới dạng số (sách, video, bài giảng,...).","Là một trang mạng xã hội.","Là một công cụ tìm kiếm.",B,2,Bắt buộc
+"Để khai thác tài nguyên trên Internet hiệu quả, bạn cần có kỹ năng gì?","Xác định từ khóa tìm kiếm phù hợp.","Đánh giá độ tin cậy của thông tin.","Sử dụng các công cụ tìm kiếm nâng cao.","Tất cả các đáp án trên.",D,2,Bắt buộc
+"Tên miền (domain name) dùng để làm gì?","Định danh địa chỉ của một máy chủ trên Internet.","Là mật khẩu truy cập website.","Là tên của người dùng.","Là tên của trình duyệt.",A,2,Bắt buộc
+"Mạng WAN là viết tắt của cụm từ nào?","Wide Area Network","World Area Network","Web Area Network","Wired Area Network",A,2,ôn tập
+"Đâu là ví dụ về mạng WAN?","Mạng máy tính trong một văn phòng.","Internet.","Mạng kết nối các máy tính trong một trường học.","Mạng Bluetooth giữa điện thoại và tai nghe.",B,2,ôn tập
+"Thiết bị nào dùng để kết nối mạng LAN với Internet?",Router,Switch,Hub,Card mạng,A,2,ôn tập
+"Trong các dịch vụ sau, dịch vụ nào KHÔNG phải là dịch vụ của điện toán đám mây?","Microsoft Office 365","Dropbox","Adobe Photoshop cài trên máy tính","Google Drive",C,2,ôn tập
+"Lợi ích của điện toán đám mây là gì?","Tiết kiệm chi phí phần cứng, phần mềm.","Truy cập dữ liệu từ mọi nơi.","Linh hoạt, dễ dàng mở rộng.","Tất cả các đáp án trên.",D,2,ôn tập
+"Nhà thông minh (Smart Home) là một ứng dụng của công nghệ nào?",Điện toán đám mây,Trí tuệ nhân tạo,Internet vạn vật (IoT),Thực tế ảo,C,2,ôn tập
+"RFID (Radio Frequency Identification) được ứng dụng trong lĩnh vực nào?","Thu phí tự động trên đường cao tốc.","Quản lí kho hàng.","Giám sát động vật.","Tất cả các đáp án trên.",D,2,ôn tập
+"Hành vi lừa đảo trên mạng (Phishing) là gì?","Là hành vi gửi email giả mạo để lừa người dùng tiết lộ thông tin nhạy cảm.","Là hành vi gửi thư rác.","Là hành vi tấn công từ chối dịch vụ.","Là hành vi bắt nạt trên mạng.",A,2,ôn tập
+"Làm thế nào để đặt mật khẩu mạnh?","Sử dụng ngày sinh.","Sử dụng tên của mình.","Kết hợp chữ hoa, chữ thường, số và ký tự đặc biệt.","Sử dụng một từ đơn giản.",C,2,ôn tập
+"Spyware là loại phần mềm độc hại có mục đích gì?","Phá hủy dữ liệu.","Ghi lại các hoạt động của người dùng một cách bí mật.","Hiển thị quảng cáo không mong muốn.","Mã hóa dữ liệu để đòi tiền chuộc.",B,2,ôn tập
+"Ransomware là gì?","Là phần mềm gián điệp.","Là phần mềm quảng cáo.","Là phần mềm độc hại mã hóa dữ liệu và đòi tiền chuộc.","Là một loại virus.",C,2,ôn tập
+"Khi sử dụng một trang web, làm thế nào để biết kết nối có an toàn (mã hóa)?","Địa chỉ bắt đầu bằng http://","Địa chỉ bắt đầu bằng https://","Trang web có nhiều hình ảnh đẹp.","Trang web tải nhanh.",B,2,ôn tập
+"Sao lưu (backup) dữ liệu có tác dụng gì?","Giúp phục hồi dữ liệu khi có sự cố.","Làm tăng dung lượng lưu trữ.","Giúp máy tính chạy nhanh hơn.","Bảo vệ máy tính khỏi virus.",A,2,ôn tập
+"Khi sử dụng Google Search, việc đặt cụm từ trong dấu ngoặc kép "" "" có tác dụng gì?","Tìm kiếm chính xác cụm từ đó.","Loại bỏ các kết quả chứa cụm từ đó.","Tìm kiếm các từ đồng nghĩa.","Tìm kiếm trên một trang web cụ thể.",A,2,ôn tập
+"Toán tử ""site:"" trong tìm kiếm Google dùng để làm gì?","Tìm kiếm trong một trang web cụ thể.","Tìm kiếm các trang web tương tự.","Tìm kiếm các file có định dạng cụ thể.","Tìm kiếm hình ảnh.",A,2,ôn tập
+"Đâu là nguồn học liệu mở uy tín?","Khan Academy","Coursera","edX","Tất cả các đáp án trên.",D,2,ôn tập
+"Hành vi nào sau đây là vi phạm đạo đức trên môi trường số?","Bắt nạt, nói xấu người khác trên mạng xã hội.","Chia sẻ thông tin hữu ích.","Bày tỏ quan điểm cá nhân một cách văn minh.","Tham gia các khóa học trực tuyến.",A,3,Bắt buộc
+"Tin giả (Fake news) là gì?","Là thông tin sai sự thật, được cố tình tạo ra và lan truyền.","Là tin tức về những chuyện không có thật.","Là tin tức mang tính hài hước.","Là những tin đã cũ.",A,3,Bắt buộc
+"Hành vi nào sau đây KHÔNG vi phạm bản quyền?","Sử dụng phần mềm không có giấy phép (phần mềm lậu).","Tải và chia sẻ phim có bản quyền một cách trái phép.","Trích dẫn một đoạn ngắn từ tác phẩm của người khác và ghi rõ nguồn.","Sao chép toàn bộ một cuốn sách và bán lại.",C,3,Bắt buộc
+"Bản quyền (Copyright) bảo vệ cái gì?","Ý tưởng, khái niệm.","Tác phẩm văn học, nghệ thuật, khoa học (sách, nhạc, phim, phần mềm,...).","Phát minh, sáng chế.","Tên thương hiệu.",B,3,Bắt buộc
+"Quyền tác giả bao gồm những quyền gì?","Quyền nhân thân (đứng tên tác phẩm,...) và quyền tài sản (sao chép, phân phối,...).","Chỉ có quyền đứng tên tác phẩm.","Chỉ có quyền bán tác phẩm.","Quyền sử dụng tác phẩm miễn phí.",A,3,Bắt buộc
+"Phần mềm nguồn mở (Open Source Software) là gì?","Là phần mềm miễn phí.","Là phần mềm mà mã nguồn được công khai để mọi người sử dụng, sửa đổi, phân phối.","Là phần mềm không có bản quyền.","Là phần mềm chỉ chạy trên hệ điều hành Linux.",B,3,Bắt buộc
+"Giấy phép Creative Commons (CC) là gì?","Là một loại giấy phép bản quyền cho phép tác giả chia sẻ tác phẩm của mình một cách linh hoạt.","Là một tổ chức chống vi phạm bản quyền.","Là một phần mềm.","Là một luật về bản quyền.",A,3,Bắt buộc
+"Luật An ninh mạng ở Việt Nam quy định những hành vi nào bị cấm?","Xúc phạm danh dự, nhân phẩm của người khác trên mạng.","Đăng tải thông tin sai sự thật gây hoang mang.","Tấn công mạng.","Tất cả các đáp án trên.",D,3,Bắt buộc
+"Khi chia sẻ thông tin trên mạng, bạn cần có trách nhiệm gì?","Kiểm chứng tính xác thực của thông tin.","Không chia sẻ thông tin cá nhân của người khác khi chưa được phép.","Sử dụng ngôn ngữ văn minh, lịch sự.","Tất cả các đáp án trên.",D,3,Bắt buộc
+"Hành vi ""đạo văn"" là gì?","Là việc sao chép tác phẩm của người khác mà không ghi rõ nguồn.","Là việc dịch một tác phẩm sang ngôn ngữ khác.","Là việc tóm tắt một tác phẩm.","Là việc trích dẫn một tác phẩm.",A,3,Bắt buộc
+"Đâu là cách ứng xử văn minh trên mạng xã hội?","Tôn trọng sự khác biệt về quan điểm.","Không tham gia vào các cuộc tranh cãi tiêu cực.","Suy nghĩ kỹ trước khi bình luận hay chia sẻ.","Tất cả các đáp án trên.",D,3,Bắt buộc
+"Hành vi tung tin giả có thể gây ra hậu quả gì?","Gây hoang mang trong xã hội.","Gây thiệt hại về kinh tế.","Xúc phạm uy tín, danh dự của cá nhân, tổ chức.","Tất cả các đáp án trên.",D,3,Bắt buộc
+"Sử dụng một bức ảnh của người khác trên mạng mà không xin phép có phải là vi phạm bản quyền không?","Không, vì nó chỉ là một bức ảnh.","Có, vì hình ảnh cũng là một tác phẩm được bảo hộ bản quyền.","Chỉ vi phạm nếu dùng vào mục đích thương mại.","Chỉ vi phạm nếu chỉnh sửa bức ảnh đó.",B,3,Bắt buộc
+"Phần mềm miễn phí (Freeware) có nghĩa là gì?","Người dùng được sử dụng miễn phí nhưng không được xem hay sửa mã nguồn.","Người dùng có thể làm mọi thứ với phần mềm.","Là phần mềm không có bản quyền.","Là phần mềm dùng thử.",A,3,Bắt buộc
+"Đâu là dấu hiệu nhận biết một trang web lừa đảo?","Yêu cầu cung cấp thông tin nhạy cảm (mật khẩu, mã OTP).","Có nhiều lỗi chính tả, ngữ pháp.","Tên miền lạ, gần giống với các trang web uy tín.","Tất cả các đáp án trên.",D,3,Bắt buộc
+"Thế nào là ""dấu chân số"" (digital footprint)?","Là dấu giày của bạn trên các thiết bị số.","Là tất cả dữ liệu bạn để lại khi hoạt động trực tuyến.","Là địa chỉ IP của bạn.","Là mật khẩu của bạn.",B,3,Bắt buộc
+"Tại sao cần phải tôn trọng bản quyền?","Để khuyến khích sự sáng tạo.","Để bảo vệ quyền lợi vật chất và tinh thần của tác giả.","Vì đó là quy định của pháp luật.","Tất cả các đáp án trên.",D,3,Bắt buộc
+"Hành vi nào bị nghiêm cấm trong Luật Công nghệ thông tin?","Cản trở hoạt động hợp pháp của hệ thống thông tin.","Bẻ khóa, trộm cắp, sử dụng mật khẩu, thông tin của người khác.","Tạo và phát tán phần mềm độc hại.","Tất cả các đáp án trên.",D,3,Bắt buộc
+"Quyền riêng tư trên không gian mạng bao gồm quyền gì?","Quyền kiểm soát thông tin cá nhân của mình.","Quyền không bị theo dõi.","Quyền được ẩn danh.","Tất cả các đáp án trên.",A,3,Bắt buộc
+"Bạn nên làm gì khi bị bắt nạt trên mạng?","Phản ứng lại bằng những lời lẽ tiêu cực.","Chặn người bắt nạt và báo cáo với người lớn hoặc quản trị viên.","Im lặng chịu đựng.","Công khai thông tin cá nhân của người bắt nạt.",B,3,Bắt buộc
+"Đồ họa máy tính được chia thành hai loại chính là gì?","Đồ họa 2D và 3D","Đồ họa động và tĩnh","Đồ họa vector và đồ họa bitmap (raster)","Đồ họa web và đồ họa in ấn",C,4,Bắt buộc
+"Đồ họa vector được tạo thành từ đâu?","Các điểm ảnh (pixel)","Các đối tượng hình học dựa trên các công thức toán học","Các hình khối 3D","Các khung hình (frame)",B,4,Bắt buộc
+"Ưu điểm chính của đồ họa vector là gì?","Có thể phóng to, thu nhỏ mà không bị vỡ hình, giảm chất lượng","Hiển thị được hình ảnh chân thực như ảnh chụp","Dễ dàng chỉnh sửa từng điểm ảnh","Dung lượng file luôn lớn hơn ảnh bitmap",A,4,Bắt buộc
+"Đồ họa bitmap được tạo thành từ đâu?","Các công thức toán học","Một lưới các điểm ảnh (pixel)","Các đường cong Bézier","Các đối tượng văn bản",B,4,Bắt buộc
+"Nhược điểm chính của đồ họa bitmap là gì?","Khó biểu diễn các hình ảnh phức tạp","Chất lượng hình ảnh sẽ giảm khi phóng to","Không thể thay đổi màu sắc","Dung lượng file luôn nhỏ",B,4,Bắt buộc
+"Phần mềm nào sau đây là phần mềm thiết kế đồ họa vector?","Adobe Photoshop","GIMP","Inkscape","Microsoft Paint",C,4,Bắt buộc
+"Phần mềm nào sau đây là phần mềm xử lí ảnh bitmap?","Adobe Illustrator","CorelDRAW","Inkscape","Adobe Photoshop",D,4,Bắt buộc
+"Logo, biểu tượng thường được thiết kế bằng loại đồ họa nào để đảm bảo tính linh hoạt khi sử dụng ở nhiều kích thước?",Đồ họa bitmap,Đồ họa vector,Đồ họa 3D,Đồ họa động,B,4,Bắt buộc
+"Trong Inkscape, công cụ nào dùng để vẽ các hình cơ bản như hình chữ nhật, hình tròn, ngôi sao?",Công cụ Bút (Pen Tool),Công cụ Lựa chọn (Selector Tool),Công cụ tạo hình khối (Shape Tool),Công cụ Văn bản (Text Tool),C,4,Bắt buộc
+"Thao tác ""tô màu"" (Fill) và ""vẽ đường viền"" (Stroke) trong thiết kế đồ họa là gì?","Fill là màu bên trong đối tượng, Stroke là màu của đường bao quanh đối tượng","Fill là màu đường viền, Stroke là màu bên trong","Cả hai đều là màu bên trong đối tượng","Cả hai đều là màu đường viền",A,4,Bắt buộc
+"Hộp thoại Fill and Stroke trong Inkscape dùng để làm gì?","Thiết lập màu tô và màu vẽ cho đối tượng","Thay đổi kích thước đối tượng","Xoay và lật đối tượng","Căn chỉnh các đối tượng",A,4,Bắt buộc
+"Các phép toán kết hợp các đối tượng đồ họa (hợp, hiệu, giao,...) trong Inkscape được gọi chung là gì?",Phép toán logic,Phép toán Boolean trên đường (Path Operations),Phép biến đổi (Transformations),Phép căn lề (Alignment),B,4,Bắt buộc
+"Phép toán Union (hợp) trong Inkscape có tác dụng gì?","Kết hợp hai hay nhiều đối tượng thành một đối tượng duy nhất","Lấy phần giao nhau của các đối tượng","Lấy phần của đối tượng trên trừ đi đối tượng dưới","Tách các đối tượng thành các phần riêng biệt",A,4,Bắt buộc
+"Đối tượng đường (Path) trong đồ họa vector là gì?","Là một tập hợp các điểm ảnh","Là một đối tượng được tạo thành từ các điểm neo (node) và các đoạn thẳng hoặc cong nối chúng lại","Là một đoạn văn bản","Là một hình chữ nhật",B,4,Bắt buộc
+"Trong Inkscape, công cụ nào cho phép chỉnh sửa các điểm neo của một đối tượng đường?",Selector Tool,Node Tool (Công cụ chỉnh sửa điểm neo),Pen Tool,Tweak Tool,B,4,Bắt buộc
+"Để lưu một sản phẩm thiết kế dưới dạng ảnh có nền trong suốt để sử dụng trên web, bạn nên chọn định dạng nào?",JPEG,BMP,PNG,GIF,C,4,Bắt buộc
+"Tờ rơi (flyer), áp phích (poster) là các sản phẩm của lĩnh vực nào?",Thiết kế web,Thiết kế đồ họa,Lập trình phần mềm,Quản trị mạng,B,4,Bắt buộc
+"Trong Inkscape, để tạo ra một bản sao của đối tượng, ta dùng lệnh gì?",Copy (Ctrl+C),Cut (Ctrl+X),Duplicate (Ctrl+D),Paste (Ctrl+V),C,4,Bắt buộc
+"Thao tác nhóm (Group) các đối tượng có tác dụng gì?","Xóa các đối tượng","Kết hợp nhiều đối tượng thành một để dễ dàng di chuyển, thay đổi kích thước cùng lúc","Thay đổi màu sắc của tất cả các đối tượng","Sao chép các đối tượng",B,4,Bắt buộc
+"Định dạng file SVG là gì?","Định dạng ảnh bitmap nén","Định dạng ảnh vector chuẩn dựa trên XML, là định dạng gốc của Inkscape","Định dạng file âm thanh","Định dạng file video",B,4,Bắt buộc
+"Ngôn ngữ lập trình là gì?","Là ngôn ngữ con người dùng để giao tiếp hằng ngày.","Là tập hợp các quy tắc để viết các chỉ thị cho máy tính thực hiện.","Là một phần mềm diệt virus.","Là một hệ điều hành.",B,5,Bắt buộc
+"Python là ngôn ngữ lập trình thuộc loại nào?","Ngôn ngữ máy","Hợp ngữ","Ngôn ngữ lập trình bậc cao","Ngôn ngữ đánh dấu",C,5,Bắt buộc
+"Trong Python, lệnh nào dùng để in dữ liệu ra màn hình?",input(),print(),display(),show(),B,5,Bắt buộc
+"Biến trong lập trình dùng để làm gì?","Để lưu trữ giá trị dữ liệu.","Để thực hiện một phép toán.","Để lặp lại một công việc.","Để đưa ra quyết định.",A,5,Bắt buộc
+"Lệnh gán `x = 5` trong Python có ý nghĩa gì?","So sánh x với 5.","Gán giá trị 5 cho biến x.","Kiểm tra xem x có bằng 5 không.","Tăng giá trị của x lên 5.",B,5,Bắt buộc
+"Kiểu dữ liệu số nguyên trong Python được kí hiệu là gì?",string,float,int,bool,C,5,Bắt buộc
+"Kiểu dữ liệu số thực (số có phần thập phân) trong Python được kí hiệu là gì?",string,float,int,bool,B,5,Bắt buộc
+"Lệnh nào dùng để nhận dữ liệu từ người dùng trong Python?",print(),get(),read(),input(),D,5,Bắt buộc
+"Cấu trúc rẽ nhánh trong Python sử dụng từ khóa nào?",if...else,for,while,switch,A,5,Bắt buộc
+"Vòng lặp `for` trong Python thường được dùng để làm gì?","Thực hiện một khối lệnh với số lần lặp biết trước hoặc duyệt qua các phần tử của một tập hợp.","Thực hiện một khối lệnh khi một điều kiện còn đúng.","Dừng chương trình.","Đưa ra một lựa chọn.",A,5,Bắt buộc
+"Vòng lặp `while` trong Python được dùng để làm gì?","Thực hiện một khối lệnh với số lần lặp biết trước.","Thực hiện một khối lệnh trong khi một điều kiện nào đó vẫn còn đúng.","Duyệt qua các phần tử của một danh sách.","So sánh hai giá trị.",B,5,Bắt buộc
+"Kiểu dữ liệu danh sách (list) trong Python là gì?","Là một tập hợp các kí tự.","Là một giá trị số.","Là một tập hợp các phần tử có thứ tự và có thể thay đổi.","Là một giá trị Đúng/Sai.",C,5,Bắt buộc
+"Làm thế nào để truy cập phần tử đầu tiên trong một danh sách `L`?",L(1),L[1],L(0),L[0],D,5,Bắt buộc
+"Xâu kí tự (string) trong Python là gì?","Là một chuỗi các kí tự.","Là một danh sách các số.","Là một kiểu dữ liệu logic.","Là một hàm.",A,5,Bắt buộc
+"Hàm (function) trong lập trình là gì?","Là một biến.","Là một khối lệnh được đặt tên, có thể thực thi nhiều lần.","Là một kiểu dữ liệu.","Là một vòng lặp.",B,5,Bắt buộc
+"Lỗi cú pháp (SyntaxError) xảy ra khi nào?","Khi chương trình chạy và gặp một giá trị không hợp lệ.","Khi chương trình vi phạm các quy tắc ngữ pháp của ngôn ngữ lập trình.","Khi chương trình cho ra kết quả sai logic.","Khi chương trình bị dừng đột ngột.",B,5,Bắt buộc
+"Quá trình tìm và sửa lỗi trong một chương trình được gọi là gì?",Testing,Running,Debugging,Compiling,C,5,Bắt buộc
+"Toán tử `**` trong Python dùng để làm gì?",Phép nhân,Phép chia,Phép cộng,Phép lũy thừa,D,5,Bắt buộc
+"Toán tử `%` trong Python dùng để làm gì?",Phép chia lấy phần nguyên,Phép chia lấy phần dư,Phép chia thông thường,Phép phần trăm,B,5,Bắt buộc
+"Để so sánh bằng hai giá trị trong Python, ta dùng toán tử nào?",=,==,!=,<>,B,5,Bắt buộc
+"Lệnh `if a > b:` có ý nghĩa gì?","Nếu a lớn hơn b thì thực hiện khối lệnh tiếp theo.","Gán giá trị của b cho a.","Lặp lại cho đến khi a lớn hơn b.","In ra màn hình 'a > b'.",A,5,ôn tập
+"`range(5)` trong Python sẽ tạo ra một dãy số nào?","1, 2, 3, 4, 5","0, 1, 2, 3, 4, 5","0, 1, 2, 3, 4","1, 2, 3, 4",C,5,ôn tập
+"`range(1, 5)` trong Python sẽ tạo ra một dãy số nào?","1, 2, 3, 4, 5","0, 1, 2, 3, 4","1, 2, 3, 4","1, 2, 3, 4, 5",C,5,ôn tập
+"Lệnh `break` trong vòng lặp dùng để làm gì?","Bỏ qua lần lặp hiện tại và tiếp tục với lần lặp tiếp theo.","Thoát ngay khỏi vòng lặp.","Tạm dừng chương trình.","Báo lỗi chương trình.",B,5,ôn tập
+"Lệnh `continue` trong vòng lặp dùng để làm gì?","Bỏ qua phần còn lại của lần lặp hiện tại và bắt đầu lần lặp tiếp theo.","Thoát ngay khỏi vòng lặp.","Dừng chương trình.","Báo cáo lỗi.",A,5,ôn tập
+"Hàm `len(s)` trả về giá trị gì nếu `s` là một xâu hoặc một danh sách?","Phần tử cuối cùng.","Phần tử đầu tiên.","Tổng các phần tử.","Số lượng phần tử.",D,5,ôn tập
+"Để thêm một phần tử `x` vào cuối danh sách `L`, ta dùng lệnh nào?",L.add(x),L.append(x),L.insert(x),L.push(x),B,5,ôn tập
+"Phương thức `.upper()` của một xâu kí tự sẽ làm gì?","Chuyển xâu thành chữ hoa.","Chuyển xâu thành chữ thường.","Đếm số kí tự.","Xóa khoảng trắng ở đầu và cuối.",A,5,ôn tập
+"Phương thức `.lower()` của một xâu kí tự sẽ làm gì?","Chuyển xâu thành chữ hoa.","Chuyển xâu thành chữ thường.","Đếm số kí tự.","Xóa khoảng trắng ở đầu và cuối.",B,5,ôn tập
+"Để khai báo một hàm trong Python, ta dùng từ khóa nào?",function,def,fun,define,B,5,ôn tập
+"Tham số (parameter) của hàm là gì?","Là giá trị được truyền vào hàm khi gọi hàm.","Là biến được định nghĩa trong phần khai báo hàm để nhận giá trị.","Là kết quả trả về của hàm.","Là tên của hàm.",B,5,ôn tập
+"Đối số (argument) của hàm là gì?","Là giá trị thực tế được truyền cho tham số của hàm khi hàm được gọi.","Là biến được định nghĩa trong hàm.","Là giá trị mà hàm trả về.","Là tên của hàm.",A,5,ôn tập
+"Lỗi `ValueError` thường xảy ra khi nào?","Khi một hàm nhận được một đối số có kiểu đúng nhưng giá trị không phù hợp.","Khi viết sai cú pháp.","Khi truy cập một phần tử không tồn tại trong danh sách.","Khi chia cho 0.",A,5,ôn tập
+"Lỗi `IndexError` thường xảy ra khi nào?","Khi viết sai cú pháp.","Khi truy cập một phần tử của danh sách bằng một chỉ số không hợp lệ (nằm ngoài phạm vi).","Khi chia cho 0.","Khi dùng sai tên biến.",B,5,ôn tập
+"Lỗi `TypeError` thường xảy ra khi nào?","Khi một phép toán hoặc hàm được áp dụng cho một đối tượng có kiểu không phù hợp.","Khi viết sai cú pháp.","Khi giá trị không hợp lệ.","Khi chia cho 0.",A,5,ôn tập
+"Lệnh `return` trong hàm dùng để làm gì?","In một giá trị ra màn hình.","Kết thúc hàm và (tùy chọn) trả về một giá trị.","Nhận một giá trị từ người dùng.","Bắt đầu một hàm.",B,5,ôn tập
+"Biến toàn cục (global variable) là gì?","Là biến được khai báo bên trong một hàm.","Là biến được khai báo bên ngoài tất cả các hàm và có thể được truy cập từ mọi nơi.","Là biến chỉ có thể dùng một lần.","Là biến không thể thay đổi giá trị.",B,5,ôn tập
+"Biến cục bộ (local variable) là gì?","Là biến được khai báo bên trong một hàm và chỉ có thể sử dụng bên trong hàm đó.","Là biến được khai báo bên ngoài các hàm.","Là biến có thể truy cập từ mọi nơi.","Là biến có giá trị không đổi.",A,5,ôn tập
+"Phương thức `.split()` của xâu kí tự dùng để làm gì?","Nối các phần tử của một danh sách thành một xâu.","Tách một xâu thành một danh sách các xâu con.","Tìm kiếm một xâu con.","Thay thế một xâu con.",B,5,ôn tập
+"Phương thức `.join()` của xâu kí tự dùng để làm gì?","Nối các phần tử của một danh sách (hoặc tập hợp lặp được) thành một xâu duy nhất.","Tách một xâu thành một danh sách.","Kiểm tra xem một xâu có chứa một xâu con khác không.","Chuyển xâu thành chữ hoa.",A,5,ôn tập
+"Hàm `int()` trong Python dùng để làm gì?","Chuyển đổi một giá trị sang kiểu số thực.","Chuyển đổi một giá trị sang kiểu số nguyên.","Chuyển đổi một giá trị sang kiểu xâu kí tự.","Chuyển đổi một giá trị sang kiểu logic.",B,5,ôn tập
+"Hàm `float()` trong Python dùng để làm gì?","Chuyển đổi một giá trị sang kiểu số thực.","Chuyển đổi một giá trị sang kiểu số nguyên.","Chuyển đổi một giá trị sang kiểu xâu kí tự.","Chuyển đổi một giá trị sang kiểu logic.",A,5,ôn tập
+"Hàm `str()` trong Python dùng để làm gì?","Chuyển đổi một giá trị sang kiểu số thực.","Chuyển đổi một giá trị sang kiểu số nguyên.","Chuyển đổi một giá trị sang kiểu xâu kí tự.","Chuyển đổi một giá trị sang kiểu logic.",C,5,ôn tập
+"Thao tác `s[1:4]` với xâu `s = 'python'` sẽ cho kết quả là gì?",'pyt','yth','tho','thon',B,5,ôn tập
+"Toán tử `in` dùng để làm gì?","Kiểm tra xem một phần tử có tồn tại trong một danh sách/xâu hay không.","Thực hiện phép gán.","Nối hai xâu.","So sánh hai số.",A,5,ôn tập
+"Đâu là công việc chính của một người thiết kế đồ họa?","Lập trình phần mềm.","Sử dụng các công cụ phần mềm để tạo ra các sản phẩm thị giác (logo, poster, website,...).","Sửa chữa máy tính.","Quản trị cơ sở dữ liệu.",B,6,Bắt buộc
+"Những kỹ năng cần có của người thiết kế đồ họa là gì?","Sáng tạo, có gu thẩm mỹ.","Sử dụng thành thạo các phần mềm thiết kế.","Kỹ năng giao tiếp, làm việc nhóm.","Tất cả các đáp án trên.",D,6,Bắt buộc
+"Ngành thiết kế đồ họa có thể làm việc ở đâu?","Công ty quảng cáo, truyền thông.","Nhà xuất bản, tòa soạn báo.","Công ty phát triển game, sản xuất phim.","Tất cả các đáp án trên.",D,6,Bắt buộc
+"Phát triển phần mềm là quá trình gì?","Là quá trình tạo ra một sản phẩm phần mềm, bao gồm nhiều giai đoạn.","Chỉ là việc viết mã (coding).","Chỉ là việc kiểm thử phần mềm.","Chỉ là việc thiết kế giao diện.",A,6,Bắt buộc
+"Quy trình phát triển phần mềm thường bao gồm các bước nào?","Phân tích yêu cầu, thiết kế, lập trình, kiểm thử, triển khai và bảo trì.","Chỉ có lập trình và kiểm thử.","Chỉ có thiết kế và lập trình.","Chỉ có phân tích và bảo trì.",A,6,Bắt buộc
+"Lập trình viên (Developer/Programmer) làm công việc gì?","Viết mã nguồn (code) để xây dựng các chức năng của phần mềm.","Kiểm tra chất lượng phần mềm.","Thiết kế giao diện người dùng.","Quản lí dự án.",A,6,Bắt buộc
+"Người kiểm thử phần mềm (Tester/QA) có vai trò gì?","Viết mã cho chương trình.","Tìm kiếm, báo cáo lỗi và đảm bảo chất lượng của phần mềm.","Gặp gỡ khách hàng để lấy yêu cầu.","Thiết kế cơ sở dữ liệu.",B,6,Bắt buộc
+"Quản trị dự án (Project Manager) trong phát triển phần mềm làm gì?","Lập kế hoạch, giám sát tiến độ, quản lí nguồn lực để đảm bảo dự án thành công.","Viết toàn bộ mã nguồn của dự án.","Chỉ kiểm thử phần mềm.","Chỉ thiết kế giao diện.",A,6,Bắt buộc
+"Kỹ sư phần mềm (Software Engineer) khác lập trình viên (Programmer) ở điểm nào?","Kỹ sư phần mềm áp dụng các nguyên tắc kỹ thuật vào toàn bộ vòng đời phát triển phần mềm, không chỉ viết mã.","Không có sự khác biệt.","Lập trình viên có vai trò cao hơn.","Kỹ sư phần mềm không cần biết lập trình.",A,6,Bắt buộc
+"Để trở thành nhà phát triển phần mềm, cần có kiến thức về lĩnh vực nào?","Ngôn ngữ lập trình.","Cấu trúc dữ liệu và giải thuật.","Cơ sở dữ liệu, mạng máy tính.","Tất cả các đáp án trên.",D,6,Bắt buộc
+"Portfolio (hồ sơ năng lực) quan trọng như thế nào đối với nhà thiết kế đồ họa?","Không quan trọng.","Rất quan trọng, nó thể hiện các sản phẩm và khả năng của nhà thiết kế.","Chỉ quan trọng khi xin việc lần đầu.","Chỉ là một bộ sưu tập hình ảnh.",B,6,Bắt buộc
+"Xu hướng hiện nay trong ngành thiết kế đồ họa là gì?","Thiết kế UI/UX (giao diện và trải nghiệm người dùng).","Đồ họa chuyển động (motion graphics).","Thiết kế 3D.","Tất cả các đáp án trên.",D,6,Bắt buộc
+"Ngôn ngữ lập trình nào phổ biến trong phát triển web (phía back-end)?","Python, JavaScript (Node.js), PHP, Java.","HTML, CSS.","C++.","Swift.",A,6,Bắt buộc
+"Ngôn ngữ nào dùng để phát triển ứng dụng cho hệ điều hành iOS?",Java,Kotlin,Swift,C#,C,6,Bắt buộc
+"Ngôn ngữ nào thường được dùng để phát triển ứng dụng cho hệ điều hành Android?",Java và Kotlin,Swift và Objective-C,C# và F#,HTML và CSS,A,6,Bắt buộc
+"Học ngành Công nghệ thông tin hoặc Khoa học máy tính có thể làm những công việc gì?","Phát triển phần mềm.","Quản trị mạng.","An ninh mạng.","Tất cả các đáp án trên.",D,6,Bắt buộc
+"Tại sao kỹ năng ""tự học"" lại quan trọng trong ngành tin học?","Vì công nghệ thay đổi và cập nhật liên tục.","Vì không ai có thể dạy bạn mọi thứ.","Để có thể tiếp thu các kiến thức và công nghệ mới.","Tất cả các đáp án trên.",D,6,Bắt buộc
+"Đâu là một trang web uy tín để các nhà phát triển phần mềm tìm kiếm thông tin và hỏi đáp?","Facebook","Stack Overflow","Instagram","TikTok",B,6,Bắt buộc
+"GitHub là một nền tảng dùng để làm gì?","Mạng xã hội.","Quản lí phiên bản mã nguồn và hợp tác phát triển phần mềm.","Xem phim trực tuyến.","Học thiết kế đồ họa.",B,6,Bắt buộc
+"""Làm việc tự do"" (Freelancer) trong ngành thiết kế đồ họa/phát triển phần mềm có nghĩa là gì?","Làm việc không lương.","Làm việc cho nhiều khách hàng khác nhau theo từng dự án mà không thuộc biên chế công ty nào.","Chỉ làm việc tại nhà.","Làm việc không có hợp đồng.",B,6,Bắt buộc
+"Đâu là ví dụ về dữ liệu?",Điểm trung bình môn Tin học là 8.5,"Các số 7, 9, 10, 8.","Học sinh A có học lực Giỏi.","Thời tiết hôm nay đẹp.",B,1,ôn tập
+"1 byte bằng bao nhiêu bit?",1,8,16,1024,B,1,ôn tập
+"Thiết bị nào sau đây chỉ là thiết bị vào (Input device)?","Màn hình cảm ứng","Loa","Máy quét (Scanner)","Máy in",C,1,ôn tập
+"Số nhị phân 1101 tương ứng với số thập phân nào?",11,12,13,14,C,1,ôn tập
+"Biểu thức logic (True AND False) OR (NOT False) cho kết quả là gì?",True,False,Không xác định,Lỗi,A,1,ôn tập
+"Định dạng âm thanh nào thường có chất lượng thấp nhất do nén mất dữ liệu nhiều?",WAV,FLAC,MP3,AIFF,C,1,ôn tập
+"Để biểu diễn một bức ảnh đen trắng (chỉ có 2 màu), mỗi pixel cần tối thiểu bao nhiêu bit?",1 bit,2 bit,4 bit,8 bit,A,1,ôn tập
+"""Kết nối tri thức với cuộc sống"" là tên của bộ sách giáo khoa nào?",Cánh Diều,Chân trời sáng tạo,Kết nối tri thức với cuộc sống,Cùng khám phá,C,1,ôn tập
+"Trong các mô hình mạng, mô hình nào mà các máy tính có vai trò bình đẳng?",Client-Server (Khách-Chủ),"Peer-to-Peer (Ngang hàng)","Star (Hình sao)","Bus (Đường thẳng)",B,2,ôn tập
+"Địa chỉ IP dùng để làm gì?","Định danh duy nhất cho một thiết bị trên mạng.","Là tên của một trang web.","Là mật khẩu truy cập mạng.","Là tốc độ của mạng.",A,2,ôn tập
+"Dịch vụ IaaS (Infrastructure as a Service) trong điện toán đám mây cung cấp gì?","Phần mềm ứng dụng.","Nền tảng để phát triển ứng dụng.","Hạ tầng máy tính ảo (máy chủ, lưu trữ, mạng).","Dịch vụ email.",C,2,ôn tập
+"Mục đích chính của việc tấn công từ chối dịch vụ (DoS/DDoS) là gì?","Ăn cắp dữ liệu.","Làm cho một dịch vụ mạng không thể truy cập được.","Cài phần mềm gián điệp.","Lừa đảo người dùng.",B,2,ôn tập
+"Xác thực hai yếu tố (2FA) là gì?","Sử dụng hai mật khẩu khác nhau.","Một phương pháp bảo mật yêu cầu hai cách xác thực khác nhau để đăng nhập.","Đăng nhập từ hai thiết bị.","Một loại phần mềm diệt virus.",B,2,ôn tập
+"Khi bạn truy cập một trang web, máy tính của bạn đóng vai trò là gì trong mô hình Client-Server?",Server (máy chủ),Client (máy khách),Router,Switch,B,2,ôn tập
+"""Netiquette"" là thuật ngữ chỉ điều gì?","Một loại mạng máy tính.","Quy tắc ứng xử trên môi trường mạng.","Một phần mềm bảo mật.","Một luật về an ninh mạng.",B,3,ôn tập
+"Hành vi phát tán thư rác (spam) có thể gây ra phiền toái gì?","Làm đầy hộp thư.","Có thể chứa liên kết lừa đảo hoặc phần mềm độc hại.","Gây lãng phí tài nguyên mạng.","Tất cả các đáp án trên.",D,3,ôn tập
+"Khi sử dụng tác phẩm của người khác cho mục đích thương mại mà không xin phép là vi phạm quyền gì của tác giả?",Quyền nhân thân,Quyền tài sản,Quyền được bảo vệ,Quyền được công bố,B,3,ôn tập
+"Tại sao không nên chia sẻ quá nhiều thông tin cá nhân trên mạng?",Để tránh bị làm phiền.,"Để tránh bị kẻ xấu lợi dụng, đánh cắp danh tính.","Để bảo vệ quyền riêng tư.","Tất cả các đáp án trên.",D,3,ôn tập
+"Nếu bạn thấy một người bạn bị bắt nạt trên mạng, bạn nên làm gì?","Hùa theo trêu chọc.","Báo cáo hành vi bắt nạt và an ủi, hỗ trợ người bạn đó.","Làm lơ như không thấy.","Chia sẻ lại bài viết bắt nạt.",B,3,ôn tập
+"Định dạng file gốc của phần mềm Inkscape là gì?",AI,PSD,SVG,CDR,C,4,ôn tập
+"Độ phân giải của ảnh bitmap, thường được đo bằng DPI (dots per inch), quan trọng khi nào?","Khi xem ảnh trên web.","Khi gửi ảnh qua email.","Khi in ảnh ra giấy.","Khi lưu ảnh.",C,4,ôn tập
+"Trong Inkscape, công cụ ""Align and Distribute"" (Căn chỉnh và phân bố) dùng để làm gì?","Thay đổi màu sắc các đối tượng.","Sắp xếp các đối tượng thẳng hàng hoặc cách đều nhau.","Nhóm các đối tượng lại.","Vẽ các đường thẳng.",B,4,ôn tập
+"Thao tác ""Ungroup"" (Rã nhóm) có tác dụng gì?","Xóa một nhóm đối tượng.","Tách một nhóm đối tượng trở lại thành các đối tượng riêng lẻ.","Nhân đôi một nhóm.","Kết hợp nhiều nhóm thành một.",B,4,ôn tập
+"Lớp (Layer) trong phần mềm thiết kế đồ họa có ích lợi gì?","Giúp quản lý các đối tượng một cách riêng biệt, dễ dàng chỉnh sửa mà không ảnh hưởng đến các đối tượng khác.","Làm cho file thiết kế nhẹ hơn.","Tăng độ phân giải của ảnh.","Chỉ để thay đổi màu nền.",A,4,ôn tập
+"Trong Python, kết quả của biểu thức `10 // 3` là bao nhiêu?",3.33,3.0,3,1,C,5,ôn tập
+"Trong Python, kết quả của biểu thức `'Hello' + ' ' + 'World'` là gì?",HelloWorld,'Hello World',Lỗi cú pháp,'Hello + World',B,5,ôn tập
+"Trong Python, lệnh `s = 'abcde'`, `s[2]` sẽ trả về giá trị gì?",'b','c','d','ab',B,5,ôn tập
+"Trong Python, câu lệnh `if x % 2 == 0:` dùng để kiểm tra điều gì?","x là số lẻ","x là số âm","x là số nguyên tố","x là số chẵn",D,5,ôn tập
+"Làm thế nào để viết chú thích (comment) trên một dòng trong Python?",// Chú thích,/* Chú thích */,# Chú thích,"-- Chú thích",C,5,ôn tập
+"Trong Python, để duyệt qua các chỉ số của một danh sách `my_list`, cách nào sau đây là đúng?","for i in my_list:","for i in range(len(my_list)):","for i in range(my_list):","for i in len(my_list):",B,5,ôn tập
+"Hàm `round(3.14159, 2)` trong Python sẽ trả về kết quả nào?",3.1,3.14,3.141,3,B,5,ôn tập
+"Trong Python, `True` và `False` thuộc kiểu dữ liệu nào?",int,str,bool,float,C,5,ôn tập
+"Nhà thiết kế UI/UX tập trung vào điều gì?","Thiết kế logo và bộ nhận diện thương hiệu.","Thiết kế giao diện người dùng và trải nghiệm người dùng cho các ứng dụng, website.","Thiết kế các ấn phẩm in ấn.","Vẽ nhân vật cho game.",B,6,ôn tập
+"Front-end developer là người làm gì?","Xây dựng phần giao diện của website/ứng dụng mà người dùng tương tác trực tiếp.","Xây dựng phần logic xử lý và cơ sở dữ liệu phía máy chủ.","Kiểm thử toàn bộ ứng dụng.","Quản lý dự án.",A,6,ôn tập
+"Back-end developer là người làm gì?","Thiết kế giao diện người dùng.","Xây dựng và duy trì phần máy chủ, ứng dụng và cơ sở dữ liệu của một website/ứng dụng.","Chuyển đổi thiết kế sang mã HTML/CSS.","Nói chuyện với khách hàng.",B,6,ôn tập
+"Scrum, Kanban là các phương pháp luận thuộc mô hình phát triển phần mềm nào?","Thác nước (Waterfall)","Linh hoạt (Agile)","Xoắn ốc (Spiral)","Chữ V (V-model)",B,6,ôn tập
+"Tại sao kỹ năng giao tiếp lại quan trọng đối với nhà phát triển phần mềm?","Để có thể làm việc hiệu quả với đồng đội, quản lý và khách hàng.","Chỉ để nói chuyện phiếm.","Không quan trọng, chỉ cần code giỏi.","Để thuyết trình sản phẩm.",A,6,ôn tập
+"""Trí tuệ nhân tạo"" (AI) và ""Học máy"" (Machine Learning) là các lĩnh vực thuộc ngành nào?",Thiết kế đồ họa,Khoa học máy tính,Quản trị kinh doanh,Marketing,B,6,ôn tập
